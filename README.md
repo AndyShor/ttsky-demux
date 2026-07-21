@@ -25,3 +25,31 @@ This design does not yet physically exist. But rendered view of this tiny chip l
 
 ![render](/docs/img/ASIC_7_cropped.png)
 
+## Update
+
+After about 10 months the shuttle was complete and packaged ASICs were delivered to
+participants. See the timeline of the shuttle on the screnshot below.
+
+![render](/docs/img/shuttle_run.png)
+
+
+## Bring up
+
+The QFN packaged chip on a breakout board can be controlled using TinyTapeout
+commander App. On this chip, this ASIC is project 421 set to 10 MHz 
+clock frequency. See parameters on images below.
+
+For functionality check I used ADG732 on a self made breakout board developped
+during FPGA validation ( see [fpga_demux repo](https://github.com/AndyShor/fpga_demux)). The ADG732 demultiplexer chip switches one input IO to 
+25 possible output IOs according to a 5-bit address and a trigger signal coming from the controlling ASIC.
+
+A handheld scope is connected to one of the outputs and green LED shining on the photo to the next one. Scope shows a high signal on a pin for about 1 second,
+then going to low, while the next pin with green LED is set to high.
+This is exactly the functionality the ASIC was designed to provide.
+
+![render](/docs/img/PXL_20260719_105141016_cropped.jpg)
+
+## Final words
+
+Keep calm and make ASICs
+
