@@ -21,13 +21,13 @@ Before submission to the fab shuttle the project was benchmarked on an FPGA dev 
 It was also tested on actual ADG732 chip on a breakout board. Look at the [fpga_demux repo](https://github.com/AndyShor/fpga_demux)
 
 ## Preview
-This design does not yet physically exist. But rendered view of this tiny chip looks like this
+ This is rendered preview of this tiny chip created as a part of submission process (Sep 2025)
 
 ![render](/docs/img/ASIC_7_cropped.png)
 
 ## Update
 
-After about 10 months the shuttle was complete and packaged ASICs were delivered to
+After about 10 months (mid-July 2026) the shuttle was completed and packaged ASICs were delivered to
 participants. See the timeline of the shuttle on the screnshot below.
 
 ![render](/docs/img/shuttle_run.png)
