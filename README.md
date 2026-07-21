@@ -47,7 +47,7 @@ A handheld scope is connected to one of the outputs and green LED shining on the
 then going to low, while the next pin with green LED is set to high.
 This is exactly the functionality the ASIC was designed to provide.
 
-![render](/docs/img/PXL_20260719_105141016_cropped.jpg)
+![render](/docs/img/ASIC_cropped_resized.jpg)
 
 ## Final words
 
